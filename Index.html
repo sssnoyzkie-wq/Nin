@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizTime - Online Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>QuizTime</h1>
+            <p>Challenge Your Mind</p>
+        </header>
+
+        <main>
+            <section id="home-screen">
+                <h2>Welcome</h2>
+                <p>Test your mind and see how much you know.</p>
+                <button id="start-btn">Tap to Start</button>
+            </section>
+
+            <section id="quiz-screen" class="hidden">
+                <div class="quiz-info">
+                    <span id="question-number"></span>
+                    <span id="score">Score: 0</span>
+                </div>
+
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <h2 id="question"></h2>
+
+                <div id="answer-buttons"></div>
+
+                <p id="feedback"></p>
+
+                <button id="next-btn" class="hidden">
+                    Next Question
+                </button>
+            </section>
+
+            <section id="result-screen" class="hidden">
+                <h2>Quiz Completed!</h2>
+                <p id="final-score"></p>
+                <p id="result-message"></p>
+                <button id="restart-btn">Try Again</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 QuizTime @ All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
